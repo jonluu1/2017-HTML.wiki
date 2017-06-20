@@ -1,4 +1,4 @@
-# Lesson 01 - ```head```
+# ```head```
 
 The ```head``` element is used by the programmer to store metadata, or data about data, for our webpage.  This data can be read by our browser but will mainly not be displayed to the viewer.  frequently, the metadata will hold information about the document title, styles, link, scripts, and various other types of metadata.  The following tags _can_ be used for metadata.  ```title```, ```style```, ```meta```, ```link```, ```script```, ```base```.
 
