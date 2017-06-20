@@ -7,7 +7,7 @@ The  ```<title>``` element is used to define the title of the document.  The inf
 * define the title of the tab
 * provide a title when the page is added to favorites
 * display a title for the page when it it looked up with a search engine.
-```
+```html
 <head>
   <title>Page Title</title>
 </head>
@@ -15,7 +15,9 @@ The  ```<title>``` element is used to define the title of the document.  The inf
 Within this ```<head>``` element, there is a ```<title>``` element that the browser will call upon.
 
 ### ```<style>```
-The ```<style>``` element is used to define information about styles in the document.  We will go into more depth about styles when we incorporate ```<style>``` with CSS.
+The ```<style>``` element is used to define information about styles in the document.
+
+We will go into more depth about styles when we incorporate ```<style>``` with CSS.
 
 ### ```<link>```
 The ```<link>``` element is used to link the site to an external style sheet.  Like the ```<style>``` element, we will go into more depth when we learn CSS.
@@ -33,7 +35,7 @@ The ```<meta>``` element is used for a splattering of metadata including, but no
 There are more ```<meta>``` tag but we will really just be focusing on these.  If you want see the list of some other ```<meta>``` tag, there is a link [here](https://gist.github.com/kevinSuttle/1997924).
 
 ### ```<script>```
-The ```<script>``` elements is used for client-side, on your machine, JavaScript.  We will touch the ```<script``` element a little right now but go into more depth in Lesson 03 when we learn JavaScript.
+The ```<script>``` elements is used for client-side, on your machine, JavaScript.  We will touch the ```<script``` element a little right now but go into more depth in Lesson 04 when we learn JavaScript.
 
 ### ```<base>```
 The ```<base>``` element sets the base URL for other URLs in the page.  We will not be using this as our sites only be accessible on _Github_ and our computers.
