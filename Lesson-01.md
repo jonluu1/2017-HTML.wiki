@@ -7,7 +7,7 @@ One key thing about HTML is that it is a ```markup``` language.  Markup is a sys
 
 ##### Anatomy of HTML
 Here is some example code
-```
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -15,7 +15,7 @@ Here is some example code
     </head>
     <body>
     <h1>This is a first level heading</h1>
-    *This is some text*
+    <p>The quick brown fox jumps over the lazy dog</p>
     </body>
 </html>
 ```
