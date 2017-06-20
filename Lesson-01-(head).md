@@ -35,7 +35,7 @@ The ```<meta>``` element is used for a splattering of metadata including, but no
 There are more ```<meta>``` tag but we will really just be focusing on these.  If you want see the list of some other ```<meta>``` tag, there is a link [here](https://gist.github.com/kevinSuttle/1997924).
 
 ### ```<script>```
-The ```<script>``` elements is used for client-side, on your machine, JavaScript.  We will touch the ```<script``` element a little right now but go into more depth in Lesson 04 when we learn JavaScript.
+The ```<script>``` elements is used for client-side, on your machine, JavaScript.  We will touch the ```<script``` element a little right now but go into more depth in a later lesson when we learn JavaScript.
 
 ### ```<base>```
 The ```<base>``` element sets the base URL for other URLs in the page.  We will not be using this as our sites only be accessible on _Github_ and our computers.
