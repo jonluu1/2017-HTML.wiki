@@ -1,11 +1,14 @@
 **[Home](https://github.com/jonluu1/2017-HTML/wiki)**
 
+***
+
 **[Intro](https://github.com/jonluu1/2017-HTML/wiki/A-Forward-in-Web-Development)**
 
 ### Lesson One
 
 **[Overview](https://github.com/jonluu1/2017-HTML/wiki/Lesson-01)**
 
-**[head]
+**[head](https://github.com/jonluu1/2017-HTML/wiki/Lesson-01-(head))**
 
+**
 
