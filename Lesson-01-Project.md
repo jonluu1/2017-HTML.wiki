@@ -10,7 +10,7 @@ Create a portfolio website with two different pages that link to each other.
 2. A navigation bar
     * There will be two link, one to the home page and one to your second page
 3. 2 Pictures
-4. 2 Links to you favorite website
+4. 2 Links to your favorite website
 5. A background song
 
 The website should be tasteful and not trashy.  This website is something that you would be OK showing to you parents or Mrs. Jenny.  __NO MEMES__.  The home page should contain information about you and the second page should be a short paragraph on your ideal travel location.
