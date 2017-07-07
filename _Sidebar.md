@@ -8,4 +8,5 @@
 **[QUIZ](https://github.com/jonluu1/2017-HTML/wiki/Quiz)**  
 ## Lesson Two
 **[Example Code](https://github.com/jonluu1/2017-HTML/wiki/Ex-Code)**  
-**[Quiz Lesson 2](https://github.com/jonluu1/2017-HTML/wiki/Quiz-Lesson-2)**
+**[Quiz Lesson 2](https://github.com/jonluu1/2017-HTML/wiki/Quiz-Lesson-2)**  
+**[Calculator Quiz](https://github.com/jonluu1/2017-HTML/wiki/Calculator-Quiz)**  
