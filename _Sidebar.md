@@ -10,3 +10,4 @@
 **[Example Code](https://github.com/jonluu1/2017-HTML/wiki/Ex-Code)**  
 **[Quiz Lesson 2](https://github.com/jonluu1/2017-HTML/wiki/Quiz-Lesson-2)**  
 **[Calculator Quiz](https://github.com/jonluu1/2017-HTML/wiki/Calculator-Quiz)**  
+**[Final](https://github.com/jonluu1/2017-HTML/wiki/Final-Project)** 
